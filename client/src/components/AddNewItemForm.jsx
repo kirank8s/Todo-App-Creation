@@ -35,7 +35,7 @@ export function AddItemForm({ onNewItem }) {
                     onChange={(e) => setNewItem(e.target.value)}
                     type="text"
                     placeholder="New Item"
-                    aria-label="New item"
+                    aria-label="What do yo want to do?"
                 />
                 <Button
                     type="submit"
